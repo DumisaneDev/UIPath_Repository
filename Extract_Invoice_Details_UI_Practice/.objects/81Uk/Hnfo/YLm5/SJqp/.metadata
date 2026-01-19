@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Invoice Item",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "SJqpMhHT3kmd9rDWqOnaBw",
+  "Reference": "C3lNn5COPUiZ7aF8u9bbwQ/SJqpMhHT3kmd9rDWqOnaBw",
+  "ParentRef": "C3lNn5COPUiZ7aF8u9bbwQ/YLm5ExwhcE2H6He46lQ_-A",
+  "Created": "2026-01-08T04:17:04.9259464Z",
+  "Updated": "2026-01-08T04:17:04.9259464Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

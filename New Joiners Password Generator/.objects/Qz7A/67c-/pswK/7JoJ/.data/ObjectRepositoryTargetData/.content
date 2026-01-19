@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="8vSXNTJTm0SVP6fVOwskeQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="rpasamples.com/passwordgenerator" CVScreenId="d1996288-700c-4fbc-b137-89b0b690b486" CvType="AnyWordGroup" DesignTimeRectangle="251, 260, 220, 45" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='generated-password' tag='SPAN' /&gt;" Guid="75c81edb-06d6-48cb-a1e6-d6d84a075d70" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Password Generator' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="d1996288-700c-4fbc-b137-89b0b690b486" CvTextArea="495, 180, 390, 37" CvTextArgument="Create a strong password" CvType="Text" DesignTimeRectangle="20, 177, 1342, 39" ElementType="Text" FuzzySelectorArgument="&lt;webctrl class='title-container' tag='DIV' type='' aaname='Create a strong password' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Create a strong password' /&gt;" Guid="d58be66a-4688-4faa-b05d-557e597fc9f2" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="12e129757d48edc038e9a07337d813fe.png" xmlns="">0q_TLi-5xtUu0gprrd13nfA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

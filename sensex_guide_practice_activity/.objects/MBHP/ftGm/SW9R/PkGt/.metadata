@@ -1,0 +1,13 @@
+﻿{
+  "Name": "25,717.20",
+  "Type": "Element",
+  "Id": "PkGtTS_4mU-XiwHtHiyE2g",
+  "Reference": "oGxYZbSE2UOA9pHkhaBgSA/PkGtTS_4mU-XiwHtHiyE2g",
+  "ParentRef": "oGxYZbSE2UOA9pHkhaBgSA/SW9Rwjy0tU-0Twyxp4ODgQ",
+  "Created": "2026-01-13T04:15:38.8377063Z",
+  "Updated": "2026-01-13T04:15:38.8377063Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

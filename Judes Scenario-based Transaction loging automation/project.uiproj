@@ -1,0 +1,6 @@
+{
+  "Name": "Judes Scenario-based Transaction loging automation",
+  "ProjectType": "Process",
+  "Description": "Blank Process",
+  "MainFile": "Main.xaml"
+}

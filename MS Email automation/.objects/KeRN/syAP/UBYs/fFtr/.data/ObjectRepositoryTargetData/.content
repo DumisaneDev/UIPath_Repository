@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Kg3TKGlgOkGpjAVpqxVPnw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com/first-automation/vendor" CVScreenId="34f31b5b-0989-4ec4-99d2-872fd5d220de" CvTextArea="25, 328, 145, 57" CvTextArgument="This" CvType="Text" DesignTimeRectangle="184, 231, 263, 85" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='discount' tag='H2' /&gt;" Guid="1e54e310-cdeb-4aab-b461-5f269db215c9" ScopeSelectorArgument="&lt;html app='msedge.exe' title='ACME System 1 - Dashboard' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="5f30565a8747b8ac068823750da7cc57.png" xmlns="">0KKjJaMei1EKDOQ9VL3EEDQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

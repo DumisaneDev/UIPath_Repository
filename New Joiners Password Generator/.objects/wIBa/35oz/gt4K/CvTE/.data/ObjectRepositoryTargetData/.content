@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="mxgt_zYYqkK1XEtW8nuZhw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="outlook.office365.com/mail/inbox/id/AAQkADQwNWVkZjQwLTkxZGItNGZiZi1hMjBiLWUwZjJhMjJmMjRlZgAQAO1E6VQn2FNOtqspJy1%2FLKE%3D" CVScreenId="fd66591d-fea5-4567-a8b8-e8282680ba5f" CvTextArea="648, 471, 187, 16" CvTextArgument="Type / to insert files and more" CvType="Text" DesignTimeRectangle="650, 468, 689, 20" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='elementToProof' parentid='editorParent_1' tag='DIV' /&gt;" Guid="13330932-29e0-4f83-871a-a3b8a9802fa4" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Mail - Dumisani Mbhele (Lubanzi Automation Academy) - Outlook' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="893089e5622602ea9ba6a13b73001774.png" xmlns="">0EJrGsdQpZ0W6WQCAKSu5Tw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

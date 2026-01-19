@@ -1,0 +1,6 @@
+{
+  "Name": "Variable_Flow_Workflow",
+  "ProjectType": "Process",
+  "Description": "Blank Process",
+  "MainFile": "Main.xaml"
+}

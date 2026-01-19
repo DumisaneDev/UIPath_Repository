@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Energetic Raindrop-Mist",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "AUWaCjcack2NRDA1GdFI5w",
+  "Reference": "IEzdr7TwB0K2ipIX1C5oDg/AUWaCjcack2NRDA1GdFI5w",
+  "ParentRef": "IEzdr7TwB0K2ipIX1C5oDg/fo5NT-YzTEWC2NllSpEDlg",
+  "Created": "2025-11-18T10:55:40.2698895Z",
+  "Updated": "2025-11-18T10:55:40.2698895Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

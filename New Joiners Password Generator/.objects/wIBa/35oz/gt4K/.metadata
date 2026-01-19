@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Edge Mail - Dumisani Mbhele (Lubanzi Automati",
+  "Type": "Screen",
+  "Id": "gt4KcUIZX0KJzXAUAwJnIQ",
+  "Reference": "tjGqiKOn20Oj01YVwDnQSQ/gt4KcUIZX0KJzXAUAwJnIQ",
+  "ParentRef": "tjGqiKOn20Oj01YVwDnQSQ/35ozzK9flUCvueog4wccwQ",
+  "Created": "2025-11-28T06:07:09.198641Z",
+  "Updated": "2025-11-28T06:07:09.198641Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.21.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

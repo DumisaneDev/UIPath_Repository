@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="HPU-beNcnU2U2ZY3KK7F2g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="56cdad59-52cb-4fb7-809d-4100f6db9a77" CvElementArea="33, 151, 16, 16" CvTextArea="51, 152, 70, 15" CvTextArgument="Split Deposit" CvType="RadioButton" DesignTimeRectangle="34, 152, 86, 14" ElementType="RadioButton" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='Split Deposit' role='radio button' /&gt;" Guid="dbaac41c-b1c2-4826-a6c8-0228066140ea" ScopeSelectorArgument="&lt;wnd app='doubleui.exe' cls='HwndWrapper*' title='DoubleUI' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="1c3be197a362bf7ad42d96001f6d8b81.png" xmlns="">05W2r9rXPt0Wn8brvGXNQTA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

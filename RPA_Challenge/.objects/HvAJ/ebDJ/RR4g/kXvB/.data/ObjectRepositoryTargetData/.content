@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="TmhXR3AU_E-ecWX1lvlF8Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="rpachallenge.com" CVScreenId="15751993-eabe-4ae7-aef2-827bf1760ab3" CvElementArea="359, 304, 169, 31" CvType="InputBox" DesignTimeRectangle="361, 292, 164, 43" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='Rpa Challenge' role='document' /&gt;&lt;ctrl idx='6' role='editable text' /&gt;" Guid="ec75d0a7-539c-4c2b-ac89-4cf3d97fd491" ScopeSelectorArgument="&lt;wnd app='msedge.exe' cls='Chrome_WidgetWin_1' title='Rpa Challenge - Work - Microsoft​ Edge' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="15751993-eabe-4ae7-aef2-827bf1760ab3" CvTextArea="361, 275, 31, 12" CvTextArgument="Email" CvType="Text" DesignTimeRectangle="361, 274, 32, 16" ElementType="InputBox" FullSelectorArgument="&lt;ctrl name='Rpa Challenge' role='document' /&gt;&lt;ctrl idx='5' role='editable text' /&gt;" Guid="930f7e88-a416-4f2a-932e-adc36b059bbb" SearchSteps="Selector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="14c760dd03d2baadde15512fe9b1bafd.png" xmlns="">0o6EqV0YASUyKr_pI9znoww</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

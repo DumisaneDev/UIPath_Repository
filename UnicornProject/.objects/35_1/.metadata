@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Edge Find Unicorn Name",
+  "Type": "App",
+  "Id": "35_19uXZp0CNaWncZT85iA",
+  "Reference": "IEzdr7TwB0K2ipIX1C5oDg/35_19uXZp0CNaWncZT85iA",
+  "Created": "2025-11-18T08:39:08.4635989Z",
+  "Updated": "2025-11-18T08:39:08.4635989Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

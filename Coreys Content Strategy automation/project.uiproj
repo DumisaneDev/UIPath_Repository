@@ -1,0 +1,6 @@
+{
+  "Name": "Coreys Content Strategy automation",
+  "ProjectType": "Process",
+  "Description": "Now that you've got the hang of the Table Extraction tool, let's see how we can extract data organized in patterns! For this, we'll head over to Corey, a Content Marketing Specialist. They have to analyze the technical content a company has published up to this point in order to evaluate and optimize the content strategy.",
+  "MainFile": "Main.xaml"
+}

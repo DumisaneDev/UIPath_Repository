@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="NXEuKnRTzUOUvT5Qh46I6w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="rpasamples.com/findunicornname" CVScreenId="eacaf270-d839-4c7d-ba58-c7ea008a8930" CvElementArea="167, 493, 182, 46" CvTextArea="187, 509, 141, 15" CvTextArgument="Get Unicorn Name" CvType="Button" DesignTimeRectangle="168, 494, 180, 44" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='getNameButton' tag='BUTTON' /&gt;" Guid="9f82f169-d480-41a6-b198-f4ec425b1735" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Find Unicorn Name' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="268c0fae7d67269ced2bf3c8a0ffc8c8.png" xmlns="">0Yohdt-VzzUy0BFOSwnFiEw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

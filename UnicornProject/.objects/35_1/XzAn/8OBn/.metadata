@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Edge Find Unicorn Name",
+  "Type": "Screen",
+  "Id": "8OBnYQQc3kyhnrt7sNnBMA",
+  "Reference": "IEzdr7TwB0K2ipIX1C5oDg/8OBnYQQc3kyhnrt7sNnBMA",
+  "ParentRef": "IEzdr7TwB0K2ipIX1C5oDg/XzAnb0UMQk-IiDe-zs_gXw",
+  "Created": "2025-11-18T08:39:09.5124902Z",
+  "Updated": "2025-11-18T08:39:09.5124902Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

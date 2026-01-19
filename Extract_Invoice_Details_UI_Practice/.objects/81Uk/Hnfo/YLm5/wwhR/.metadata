@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Display All Invoices",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "wwhRdAlzzUKvRzi0cub5Nw",
+  "Reference": "C3lNn5COPUiZ7aF8u9bbwQ/wwhRdAlzzUKvRzi0cub5Nw",
+  "ParentRef": "C3lNn5COPUiZ7aF8u9bbwQ/YLm5ExwhcE2H6He46lQ_-A",
+  "Created": "2026-01-08T04:10:41.8261814Z",
+  "Updated": "2026-01-08T04:10:41.8261814Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

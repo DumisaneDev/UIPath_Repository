@@ -1,0 +1,6 @@
+{
+  "Name": "First Run with Studio",
+  "ProjectType": "Process",
+  "Description": "A simple process to publish and run.",
+  "MainFile": "Main.xaml"
+}

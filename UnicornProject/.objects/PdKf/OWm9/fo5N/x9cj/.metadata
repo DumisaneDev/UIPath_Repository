@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Get Unicorn Name",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "x9cjj6hyhUeo500k8sU2Ew",
+  "Reference": "IEzdr7TwB0K2ipIX1C5oDg/x9cjj6hyhUeo500k8sU2Ew",
+  "ParentRef": "IEzdr7TwB0K2ipIX1C5oDg/fo5NT-YzTEWC2NllSpEDlg",
+  "Created": "2025-11-18T09:49:10.261522Z",
+  "Updated": "2025-11-18T09:49:10.261522Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

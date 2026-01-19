@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Generate new password",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "u2xL1VqMSUmHgHApaH6O1g",
+  "Reference": "tjGqiKOn20Oj01YVwDnQSQ/u2xL1VqMSUmHgHApaH6O1g",
+  "ParentRef": "tjGqiKOn20Oj01YVwDnQSQ/pswK_zcgsUKUsonilmTTHg",
+  "Created": "2025-11-28T05:52:06.1800801Z",
+  "Updated": "2025-11-28T05:52:06.1800801Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.21.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

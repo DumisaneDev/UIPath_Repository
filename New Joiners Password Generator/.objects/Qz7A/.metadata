@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Edge Password Generator",
+  "Type": "App",
+  "Id": "Qz7AW2q8ykmBymmBAIHBuA",
+  "Reference": "tjGqiKOn20Oj01YVwDnQSQ/Qz7AW2q8ykmBymmBAIHBuA",
+  "Created": "2025-11-28T05:45:12.4696616Z",
+  "Updated": "2025-11-28T05:45:12.4696616Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.21.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Edge Download Automation & RPA White papers, eGuides  UiPath",
+  "Type": "App",
+  "Id": "1Q3KhZAbL06w6iejQn-fDg",
+  "Reference": "EnVGXG_RcUqhprfy8UtC6g/1Q3KhZAbL06w6iejQn-fDg",
+  "Created": "2025-12-01T13:00:29.503241Z",
+  "Updated": "2025-12-01T13:00:29.503241Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.21.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

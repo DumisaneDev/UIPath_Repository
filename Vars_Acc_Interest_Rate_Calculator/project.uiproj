@@ -1,0 +1,6 @@
+{
+  "Name": "Vars_Acc_Interest_Rate_Calculator",
+  "ProjectType": "Process",
+  "Description": "Blank Process",
+  "MainFile": "Main.xaml"
+}

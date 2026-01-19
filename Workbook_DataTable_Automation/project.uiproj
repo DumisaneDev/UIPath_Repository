@@ -1,0 +1,6 @@
+{
+  "Name": "Workbook_DataTable_Automation",
+  "ProjectType": "Process",
+  "Description": "Example of an automation using data tables and workbook activities.",
+  "MainFile": "Main.xaml"
+}

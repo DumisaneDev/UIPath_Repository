@@ -1,0 +1,17 @@
+﻿{
+  "Name": "What is your name",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "uina76Ws-kittUVKYi2PkQ",
+  "Reference": "IEzdr7TwB0K2ipIX1C5oDg/uina76Ws-kittUVKYi2PkQ",
+  "ParentRef": "IEzdr7TwB0K2ipIX1C5oDg/8OBnYQQc3kyhnrt7sNnBMA",
+  "Created": "2025-11-18T09:09:13.2393154Z",
+  "Updated": "2025-11-18T09:10:28.6497894Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

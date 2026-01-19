@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Browse this computer",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "iGNfgGVM-UafhbIxGCG0yQ",
+  "Reference": "tjGqiKOn20Oj01YVwDnQSQ/iGNfgGVM-UafhbIxGCG0yQ",
+  "ParentRef": "tjGqiKOn20Oj01YVwDnQSQ/gt4KcUIZX0KJzXAUAwJnIQ",
+  "Created": "2025-11-28T06:20:59.3540446Z",
+  "Updated": "2025-11-28T06:20:59.3540446Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.21.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

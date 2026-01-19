@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="SiTMy7Fkd0ytDG5UzERYmw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="nseindia.com" CVScreenId="b2fac31b-9098-407f-8079-814604f9bcfa" CvElementArea="191, 358, 18, 18" CvType="ArrowButton" DesignTimeRectangle="196, 358, 10, 16" ElementType="Icon" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-role='img' parentid='main_menu' tag='svg' /&gt;" Guid="e9286d2d-ab31-42b4-9ab4-a71e9c3c7152" ScopeSelectorArgument="&lt;html app='msedge.exe' title='NSE - National Stock Exchange of India Ltd: Live Share/Stock Market News &amp;amp;amp; Updates, Quotes- Nseindia.com' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="b2fac31b-9098-407f-8079-814604f9bcfa" CvElementArea="191, 358, 18, 18" CvTextArea="114, 358, 77, 17" CvTextArgument="25,774.90" CvType="ArrowButton" DesignTimeRectangle="115, 358, 132, 17" FuzzySelectorArgument="&lt;webctrl class='index_value' parentid='main_menu' tag='DIV' type='' aaname='25,7' matching:class='fuzzy' fuzzylevel:class='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='25,768.20' /&gt;" Guid="37c6c9af-6f39-4412-b239-0047a6b21a71" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="0d7c9961ac5341d96f9174e0fbe7d4bc.png" xmlns="">0Hlg_d0c1k0CoDs9BnlGppQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetAttributeGeneric</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

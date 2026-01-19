@@ -1,0 +1,6 @@
+{
+  "Name": "Extract_Invoice_Details_UI_Practice",
+  "ProjectType": "Process",
+  "Description": "Blank Process",
+  "MainFile": "Main.xaml"
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Discount",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "0O1lgLAa7EyOrTD09oOoWg",
+  "Reference": "vy1TQkA7HEu1lnfqjNeJtw/0O1lgLAa7EyOrTD09oOoWg",
+  "ParentRef": "vy1TQkA7HEu1lnfqjNeJtw/UBYsBlSkPkuUsijP4eu7qw",
+  "Created": "2025-11-25T03:26:12.783105Z",
+  "Updated": "2025-11-25T03:26:12.783105Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.20.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

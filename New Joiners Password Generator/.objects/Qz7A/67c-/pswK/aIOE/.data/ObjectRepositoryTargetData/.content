@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="b31b0B-uTU-UF82KqEcjZw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="rpasamples.com/passwordgenerator" CVScreenId="4f4ee343-14e4-420d-9fd0-9579bd4eb942" CvTextArea="501, 342, 29, 21" CvTextArgument="24" CvType="Text" DesignTimeRectangle="501, 337, 34, 35" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='txt-length' tag='INPUT' type='text' class='len-textbox' aaname='' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="08e19081-75e9-40be-a19d-e1ccd3936798" IsResponsive="True" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Password Generator' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="4f4ee343-14e4-420d-9fd0-9579bd4eb942" CvTextArea="314, 343, 184, 25" CvTextArgument="Password length:" CvType="Text" DesignTimeRectangle="315, 340, 184, 27" ElementType="Text" FuzzySelectorArgument="&lt;webctrl class='label-length' tag='SPAN' type='' aaname='Password length:' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Password length:' /&gt;" Guid="0295a1dd-f922-4f03-9ae4-082944c1ae36" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="e530e02e441a14943508f55f32f1d24d.png" xmlns="">0X2UlQyZlVUOUZkMGuerW2A</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

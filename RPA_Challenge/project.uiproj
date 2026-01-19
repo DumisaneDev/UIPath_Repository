@@ -1,0 +1,6 @@
+{
+  "Name": "RPA_Challenge",
+  "ProjectType": "Process",
+  "Description": "n this course's practice, you'll slip into the shoes of Morgan, a recruiter who works for a contracting company. Morgan has to fill in the details of the contractors of their collaborators into the RPA Challenge(opens in a new tab) platform. ",
+  "MainFile": "Main.xaml"
+}

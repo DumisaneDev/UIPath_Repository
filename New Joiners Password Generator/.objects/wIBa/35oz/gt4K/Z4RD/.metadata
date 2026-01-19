@@ -1,0 +1,14 @@
+﻿{
+  "Name": "New mailCreate a new e…",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "Z4RDAwJkNECCnwp0GsvDVA",
+  "Reference": "tjGqiKOn20Oj01YVwDnQSQ/Z4RDAwJkNECCnwp0GsvDVA",
+  "ParentRef": "tjGqiKOn20Oj01YVwDnQSQ/gt4KcUIZX0KJzXAUAwJnIQ",
+  "Created": "2025-11-28T06:07:42.2044047Z",
+  "Updated": "2025-11-28T06:07:42.2044047Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.21.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

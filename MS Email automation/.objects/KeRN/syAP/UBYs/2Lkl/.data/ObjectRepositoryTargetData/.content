@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="eAQeK8bMfkKS7fUGgGfe0g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="academy.uipath.com/learning-plans/desktop-automation-citizen-developer-foundation" CVScreenId="40857e6b-5ea8-48fd-823c-58c093235d8c" CvElementArea="26, 377, 205, 46" CvType="InputBox" DesignTimeRectangle="27, 379, 178, 43" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='vendor' tag='INPUT' /&gt;" Guid="8ffa9052-693b-4df2-9889-5611f49226f1" ScopeSelectorArgument="&lt;html app='msedge.exe' title='ACME System 1 - Dashboard' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="9f71394a1333b03fb32be1cd80b315af.png" xmlns="">0TvNft5O8ekKMO7m3306mVQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

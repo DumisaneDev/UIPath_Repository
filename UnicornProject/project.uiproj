@@ -1,0 +1,6 @@
+{
+  "Name": "UnicornProject",
+  "ProjectType": "Process",
+  "Description": "Using a robot to automate retriving values from excel sheet especically the name of my little pony",
+  "MainFile": "Main.xaml"
+}

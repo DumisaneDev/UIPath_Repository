@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="5yyJVRX2gUi9dh7BEiZMuA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="nseindia.com" CVScreenId="e8cf6e7c-111c-4ad4-8d4e-106af44c552f" CvElementArea="185, 358, 18, 18" CvType="ArrowButton" DesignTimeRectangle="115, 358, 137, 17" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='index_value' parentid='main_menu' tag='DIV' /&gt;" Guid="a0a3de00-7a94-48ac-bbdf-a84f14df773c" ScopeSelectorArgument="&lt;html app='msedge.exe' title='NSE - National Stock Exchange of India Ltd: Live Share/Stock Market News &amp;amp;amp; Updates, Quotes- Nseindia.com' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="e8cf6e7c-111c-4ad4-8d4e-106af44c552f" CvElementArea="185, 358, 18, 18" CvType="ArrowButton" DesignTimeRectangle="194, 358, 10, 16" ElementType="Icon" FullSelectorArgument="&lt;webctrl aria-role='img' parentid='main_menu' tag='svg' /&gt;" Guid="74c98ab9-ae6d-41cd-bc19-a1a740e29e3a" SearchSteps="Selector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="fd121e0829d8e441b7bb520c15145eb2.png" xmlns="">0nQxYMWxx3ki85k2WsPR4mg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

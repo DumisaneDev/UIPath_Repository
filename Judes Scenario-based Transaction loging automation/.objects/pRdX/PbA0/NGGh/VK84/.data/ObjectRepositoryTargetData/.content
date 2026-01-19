@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="SFZy0ISPDkus0berFUZWPA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="812bf0a0-7507-4c41-abf6-2b7184ab6b07" CvElementArea="33, 101, 16, 16" CvTextArea="52, 102, 43, 15" CvTextArgument="Deposit" CvType="RadioButton" DesignTimeRectangle="34, 102, 59, 14" ElementType="RadioButton" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='Deposit' role='radio button' /&gt;" Guid="997a4f2f-1c92-47c5-bc64-20112dfa0795" ScopeSelectorArgument="&lt;wnd app='doubleui.exe' cls='HwndWrapper*' title='DoubleUI' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="a8171f65972cb10e7bb75d043cf04211.png" xmlns="">0VvBwFHgZMUeYrtgFyGdYAw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

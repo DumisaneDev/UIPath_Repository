@@ -1,0 +1,14 @@
+﻿{
+  "Name": "What month were you bor…",
+  "Type": "Element",
+  "TaxonomyType": "Dropdown",
+  "Id": "ZyIHTyRHmEKrAoo9133foA",
+  "Reference": "IEzdr7TwB0K2ipIX1C5oDg/ZyIHTyRHmEKrAoo9133foA",
+  "ParentRef": "IEzdr7TwB0K2ipIX1C5oDg/8OBnYQQc3kyhnrt7sNnBMA",
+  "Created": "2025-11-18T09:01:16.7520632Z",
+  "Updated": "2025-11-18T09:01:16.7520632Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

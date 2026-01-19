@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Transaction #",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "CsjI0nWEoE6qfQ_Dh_RPPQ",
+  "Reference": "RVVcmXFl_kmg5PrW-gMTyQ/CsjI0nWEoE6qfQ_Dh_RPPQ",
+  "ParentRef": "RVVcmXFl_kmg5PrW-gMTyQ/atdgzxLc3EGpBZbL9TblKQ",
+  "Created": "2025-12-08T15:27:49.0714855Z",
+  "Updated": "2025-12-08T15:27:49.0714855Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.21.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Attach a file to this …",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "xTT689pc_0WAw5G90iULsg",
+  "Reference": "tjGqiKOn20Oj01YVwDnQSQ/xTT689pc_0WAw5G90iULsg",
+  "ParentRef": "tjGqiKOn20Oj01YVwDnQSQ/gt4KcUIZX0KJzXAUAwJnIQ",
+  "Created": "2025-11-28T06:20:22.919478Z",
+  "Updated": "2025-11-28T06:20:22.919478Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.21.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Cash In",
+  "Type": "Element",
+  "Id": "__v5M4McYEmb9oXGH1bjeA",
+  "Reference": "ZQ9qTQSnZU-jULAhFcODkw/__v5M4McYEmb9oXGH1bjeA",
+  "ParentRef": "ZQ9qTQSnZU-jULAhFcODkw/KOmtigYCYkOSmFru7MnSAg",
+  "Created": "2026-01-12T15:50:16.4642837Z",
+  "Updated": "2026-01-12T15:50:16.4642837Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

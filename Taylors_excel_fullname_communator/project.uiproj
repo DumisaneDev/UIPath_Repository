@@ -1,0 +1,6 @@
+{
+  "Name": "Taylors_excel_fullname_communator",
+  "ProjectType": "Process",
+  "Description": "Blank Process",
+  "MainFile": "Main.xaml"
+}

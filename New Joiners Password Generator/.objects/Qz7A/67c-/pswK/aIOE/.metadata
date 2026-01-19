@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Password length",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "aIOEgim2D0u3pfeCd-FC6w",
+  "Reference": "tjGqiKOn20Oj01YVwDnQSQ/aIOEgim2D0u3pfeCd-FC6w",
+  "ParentRef": "tjGqiKOn20Oj01YVwDnQSQ/pswK_zcgsUKUsonilmTTHg",
+  "Created": "2025-11-28T05:49:54.6910599Z",
+  "Updated": "2025-11-28T05:49:54.6910599Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.21.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

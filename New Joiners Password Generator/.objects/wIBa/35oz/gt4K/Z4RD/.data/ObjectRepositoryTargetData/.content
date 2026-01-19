@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="ioHUBZG8yEm8O3m4I0J8lg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="outlook.office365.com/mail/inbox/id/AAQkADQwNWVkZjQwLTkxZGItNGZiZi1hMjBiLWUwZjJhMjJmMjRlZgAQAO1E6VQn2FNOtqspJy1%2FLKE%3D" CVScreenId="13adc06e-88d6-460c-84f2-ef3656a34dee" CvElementArea="71, 213, 135, 36" CvType="InputBox" DesignTimeRectangle="73, 215, 107, 32" ElementType="Button" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl aria-label='New mail' tag='BUTTON' type='button' class='fui-Button r1alrhcs ms-Button ms-ButtonNext fui-SplitButton__primaryActionButton fECYs kXMGw ___yzc5gd0 fqrbt79 fepn2xe f1jkagg5 f1osuteh fi2ljxd f62i5r0 figsok6 f1p3nwhy f11589ue f1q5o8ev f1pdflbu f1s2uweq fr80ssc f1ukrpxl fecsdlb f8gmj8i f1ap8nzx f1igan7k fjag8bx f1h0usnq fs4ktlq f16h9ulv fx2bmrt f1r9enuy fdvt4n0 f1l34yyb f1grx941 fvu92y3 f1inhm4x f1dk6j8u foby26i fmut7hd fyp0hol f1o7mrt1 fcdmgxe fiwhxet f1aopgo3 fzbde9z f12na9cb f95gxuk f1n5876c fj41uil f1it5djm f1e0lx47 f107v6xj f1sbtcvk f12huiiw fdghr9 f15vdbe4 f1orqat1 fcep1m2 f1x37qnr fn4c73s f15wtks5 fu319zo' aaname='New mailCreate a new email message. (N)' matching:aria-label='fuzzy' fuzzylevel:aria-label='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='&amp;#xA;New mail&amp;#xA;Create a new email message. (N)' /&gt;" Guid="d2b9c91f-d7e2-4432-8aea-54cf2d0fd633" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Mail - Dumisani Mbhele (Lubanzi Automation Academy) - Outlook' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="13adc06e-88d6-460c-84f2-ef3656a34dee" CvElementArea="71, 213, 135, 36" CvType="InputBox" DesignTimeRectangle="105, 221, 62, 20" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='New mail' parentid='588' tag='SPAN' type='' class='textContainer ___1wut5zj fz5stix fruq291' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='New mail' /&gt;" Guid="f4b804d5-e368-4366-93a3-6a785060bc13" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="e99e701d703c08d1ccc11fe512e42438.png" xmlns="">0JriWB7eBeEWEWRQFd0CP1Q</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

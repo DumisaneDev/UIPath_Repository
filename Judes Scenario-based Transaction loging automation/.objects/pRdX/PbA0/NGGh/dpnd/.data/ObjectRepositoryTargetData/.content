@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="I3nE3_t0kkCV3tP-tNML7w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="f5e48c44-a5ee-4b90-87a3-5f34e0292df6" CvElementArea="33, 126, 16, 17" CvTextArea="51, 127, 62, 12" CvTextArgument="Withdrawal" CvType="RadioButton" DesignTimeRectangle="34, 127, 79, 14" ElementType="RadioButton" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl automationid='Withdrawalradiobutton' /&gt;" Guid="67a10f05-767a-43c7-8d22-042308dc06fd" ScopeSelectorArgument="&lt;wnd app='doubleui.exe' cls='HwndWrapper*' title='DoubleUI' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="442b745e6ed0d659296bfb2126c5d342.png" xmlns="">0MxJmJO6H-0ybvRcwPVyayg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

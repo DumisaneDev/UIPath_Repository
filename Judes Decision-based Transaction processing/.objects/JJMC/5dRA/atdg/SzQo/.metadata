@@ -1,0 +1,14 @@
+﻿{
+  "Name": "On Us Check",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "SzQo7ur2gk-R113VWywhhg",
+  "Reference": "RVVcmXFl_kmg5PrW-gMTyQ/SzQo7ur2gk-R113VWywhhg",
+  "ParentRef": "RVVcmXFl_kmg5PrW-gMTyQ/atdgzxLc3EGpBZbL9TblKQ",
+  "Created": "2025-12-08T15:25:14.7963586Z",
+  "Updated": "2025-12-08T15:25:14.7963586Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.21.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

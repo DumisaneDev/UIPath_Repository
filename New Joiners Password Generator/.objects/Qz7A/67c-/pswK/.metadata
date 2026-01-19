@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Edge Password Generator",
+  "Type": "Screen",
+  "Id": "pswK_zcgsUKUsonilmTTHg",
+  "Reference": "tjGqiKOn20Oj01YVwDnQSQ/pswK_zcgsUKUsonilmTTHg",
+  "ParentRef": "tjGqiKOn20Oj01YVwDnQSQ/67c-kStNOEmzsiowGPWFMQ",
+  "Created": "2025-11-28T05:45:13.0248688Z",
+  "Updated": "2025-11-28T05:45:13.0248688Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.21.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

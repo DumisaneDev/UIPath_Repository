@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="30gz76OUTUKz17wkR0ib_w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="outlook.office365.com/mail/inbox/id/AAQkADQwNWVkZjQwLTkxZGItNGZiZi1hMjBiLWUwZjJhMjJmMjRlZgAQAO1E6VQn2FNOtqspJy1%2FLKE%3D" DesignTimeRectangle="710, 324, 588, 23" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='8' tag='DIV' /&gt;" Guid="ff664b90-7c10-4111-bb4f-894d824c4c59" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Mail - Dumisani Mbhele (Lubanzi Automation Academy) - Outlook' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="91fb94973dcfc0a5236b743acca500e6.png" xmlns="">0umTz_23KxUWHBb5rc15rpg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="TbG4bd0dykqW09tlUVSxlg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com/invoices/search" CVScreenId="3300563d-7b10-4d2d-89bc-16c67efc42d5" CvElementArea="99, 549, 149, 37" CvTextArea="114, 560, 121, 16" CvTextArgument="Display All Invoices" CvType="Button" DesignTimeRectangle="101, 550, 146, 34" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='buttonShowAll' tag='BUTTON' /&gt;" Guid="a9711d44-b1f3-47f2-a727-3a6756276d78" ScopeSelectorArgument="&lt;html app='msedge.exe' title='ACME System 1 - Search' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="26db08d722fbe6afaed3e292e8913d48.png" xmlns="">0ztk9CAl0gE2HoOgDMgF02Q</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

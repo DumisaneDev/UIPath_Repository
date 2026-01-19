@@ -1,0 +1,14 @@
+﻿{
+  "Name": "This client doesn't ben…",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "fFtrZbnkaEGxWclZE6pBbw",
+  "Reference": "vy1TQkA7HEu1lnfqjNeJtw/fFtrZbnkaEGxWclZE6pBbw",
+  "ParentRef": "vy1TQkA7HEu1lnfqjNeJtw/UBYsBlSkPkuUsijP4eu7qw",
+  "Created": "2025-11-25T04:18:52.500991Z",
+  "Updated": "2025-11-25T04:18:52.500991Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.20.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

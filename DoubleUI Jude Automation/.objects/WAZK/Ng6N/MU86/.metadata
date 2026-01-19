@@ -1,0 +1,13 @@
+﻿{
+  "Name": "DoubleUI",
+  "Type": "Screen",
+  "Id": "MU86l1TDJkScinBO6D46Jw",
+  "Reference": "wgEH_PqZZUOoz-cnhCnK9Q/MU86l1TDJkScinBO6D46Jw",
+  "ParentRef": "wgEH_PqZZUOoz-cnhCnK9Q/Ng6NKIsT40mav_IFWcdj_Q",
+  "Created": "2025-12-01T10:26:14.9936476Z",
+  "Updated": "2025-12-01T10:26:14.9936476Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.21.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

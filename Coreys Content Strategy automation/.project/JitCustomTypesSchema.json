@@ -1,0 +1,143 @@
+{
+  "exportedBy": null,
+  "bundleHash": null,
+  "version": "1.0.0.0",
+  "jitAssemblyCompilerCommands": [
+    {
+      "providerName": "TypedDataTable",
+      "typedDataTableDto": {
+        "id": 1,
+        "idRef": "NExtractDataGeneric`1_1",
+        "hash": "NExtractDataGeneric`1_1|DataTable|MztJUPM7qYMt2B1KgyMpJsQgcqA4MsdH5MoLhxE8IQ0",
+        "dataType": "System.Data.DataTable, System.Data.Common",
+        "columns": [
+          {
+            "columnName": "Evolving Agentic Testing:(0)(0)",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Everest Group Full Suite(0)(0)",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "UiPath Named a Leader in the(0)(0)",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Evolving Agentic Testing:(1)(0)",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Everest Group Full Suite(1)(0)",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "UiPath Named a Leader in the(1)(0)",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Evolving Agentic Testing:(2)(0)",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Everest Group Full Suite(2)(0)",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "UiPath Named a Leader in the(2)(0)",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Evolving Agentic Testing:(0)(1)",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Everest Group Full Suite(0)(1)",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "UiPath Named a Leader in the(0)(1)",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Evolving Agentic Testing:(1)(1)",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Everest Group Full Suite(1)(1)",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "UiPath Named a Leader in the(1)(1)",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Evolving Agentic Testing:(2)(1)",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Everest Group Full Suite(2)(1)",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "UiPath Named a Leader in the(2)(1)",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Evolving Agentic Testing:(0)",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Everest Group Full Suite(0)",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "UiPath Named a Leader in the(0)",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Evolving Agentic Testing:(1)",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Everest Group Full Suite(1)",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "UiPath Named a Leader in the(1)",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Evolving Agentic Testing:(2)",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Everest Group Full Suite(2)",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "UiPath Named a Leader in the(2)",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Evolving Agentic Testing:(3)",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Everest Group Full Suite(3)",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "UiPath Named a Leader in the(3)",
+            "dataType": "System.String, System.Private.CoreLib"
+          }
+        ]
+      },
+      "entityAssemblyKey": {
+        "name": "Studio.Generated.TypedDataTable1",
+        "hash": "NExtractDataGeneric`1_1|DataTable|3gaUBw1ZtYW6Z7vc2Xj97JF05Qwj3d4V7BkVSYPWDzk",
+        "assemblyName": "Studio.Generated.TypedDataTable1"
+      }
+    }
+  ]
+}

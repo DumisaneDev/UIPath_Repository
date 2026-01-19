@@ -1,0 +1,6 @@
+{
+  "Name": "Excel_Datatable_and_Workbooks",
+  "ProjectType": "Library",
+  "Description": "Blank Library",
+  "MainFile": "NewActivity.xaml"
+}

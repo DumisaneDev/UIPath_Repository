@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="7QW_Ux5NckihxT-apWqD3A" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="outlook.office365.com/mail/inbox/id/AAQkADQwNWVkZjQwLTkxZGItNGZiZi1hMjBiLWUwZjJhMjJmMjRlZgAQAK1gmH8ahNNIgMSdznOmt%2Bo%3D" CVScreenId="5cddf399-0442-4b18-9465-6d3a7ad10e30" CvTextArea="463, 262, 135, 16" CvTextArgument="Browse this computer" CvType="Text" DesignTimeRectangle="463, 259, 250, 19" ElementType="Text" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl class='label-578' parentname='Browse this computer' tag='SPAN' type='' aaname='Browse this computer' matching:class='fuzzy' fuzzylevel:class='0.0' matching:parentname='fuzzy' fuzzylevel:parentname='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Browse this computer' /&gt;" Guid="3694ed04-5c85-4776-aa1b-28f67ab695c7" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Mail - Dumisani Mbhele (Lubanzi Automation Academy) - Outlook' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="5cddf399-0442-4b18-9465-6d3a7ad10e30" CvTextArea="463, 262, 135, 16" CvTextArgument="Browse this computer" CvType="Text" DesignTimeRectangle="423, 252, 306, 32" ElementType="Button" FuzzySelectorArgument="&lt;webctrl aria-label='Browse this computer' aria-role='menuitem' tag='BUTTON' type='' class='root-575' aaname='Browse this computer' matching:aria-label='fuzzy' fuzzylevel:aria-label='0.0' matching:aria-role='fuzzy' fuzzylevel:aria-role='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='&amp;#xA;Browse this computer' /&gt;" Guid="a93d1ec3-b257-4806-a2c7-6adc25bcc1ab" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="261841e58bdf25adf765fc69a56d8a15.png" xmlns="">007hZ9rBzskmiZN3tUMHKhA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

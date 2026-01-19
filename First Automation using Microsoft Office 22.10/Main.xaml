@@ -1,0 +1,314 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" VisualBasic.Settings="{x:Null}" sap:VirtualizedContainerService.HintSize="1573.6,4576" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:si="clr-namespace:System.IO;assembly=System.Private.CoreLib" xmlns:snm="clr-namespace:System.Net.Mail;assembly=System.Net.Mail" xmlns:ue="clr-namespace:UiPath.Excel;assembly=UiPath.Excel.Activities" xmlns:ueab="clr-namespace:UiPath.Excel.Activities.Business;assembly=UiPath.Excel.Activities" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:um="clr-namespace:UiPath.Mail;assembly=UiPath.Mail.Activities" xmlns:umab="clr-namespace:UiPath.Mail.Activities.Business;assembly=UiPath.Mail.Activities" xmlns:umabf="clr-namespace:UiPath.Mail.Activities.Business.ForEachMail;assembly=UiPath.Mail.Activities" xmlns:umabh="clr-namespace:UiPath.Mail.Activities.Business.HtmlEditor;assembly=UiPath.Mail.Activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <scg:List x:TypeArguments="x:String" Capacity="86">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Activities.System.Binding</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>UiPath.Excel</x:String>
+      <x:String>UiPath.Word</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>UiPath.Mail</x:String>
+      <x:String>UiPath.Presentations</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>UiPath.Mail.Activities.Business</x:String>
+      <x:String>UiPath.Shared.Activities.ConnectionService.Contracts</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>UiPath.Mail.Activities.Business.ForEachMail</x:String>
+      <x:String>UiPath.Shared.Activities.Business</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.Excel.Model</x:String>
+      <x:String>UiPath.Excel.Activities.Business</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Models</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.Mail.Activities.Utils</x:String>
+      <x:String>UiPath.Mail.Activities.Business.HtmlEditor</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+    </scg:List>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <scg:List x:TypeArguments="AssemblyReference" Capacity="112">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>Microsoft.Win32.Primitives</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>NPOI</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.ValueTuple</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.Excel</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.Mail</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>UiPath.Presentations</AssemblyReference>
+      <AssemblyReference>UiPath.Presentations.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Word</AssemblyReference>
+      <AssemblyReference>UiPath.Word.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Workflow</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>UiPath.Presentations.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.Word.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+    </scg:List>
+  </TextExpression.ReferencesForImplementation>
+  <sap:WorkflowViewStateService.ViewState>
+    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+      <x:Boolean x:Key="ShouldExpandAll">True</x:Boolean>
+    </scg:Dictionary>
+  </sap:WorkflowViewStateService.ViewState>
+  <ueab:SequenceX DisplayName="Single Excel Process Scope" sap:VirtualizedContainerService.HintSize="742,4332" sap2010:WorkflowViewState.IdRef="SequenceX_1">
+    <ueab:SequenceX.Variables>
+      <Variable x:TypeArguments="ue:IWorkbookQuickHandle" Default="[new WorkbookQuickHandle(workbookPath:=&quot;Project_Notebook.xlsx&quot;,visible:=True,autoSave:=False,createNew:=True,readOnly:=False,isWorkspace:=True)]" Name="Notes" />
+      <Variable x:TypeArguments="x:String" Name="FileName" />
+      <Variable x:TypeArguments="x:String" Name="FileExtension" />
+      <Variable x:TypeArguments="x:String" Name="CustomerDiscount" />
+    </ueab:SequenceX.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <umab:OutlookApplicationCard Account="{x:Null}" AccountMismatchBehavior="UseDefaultEmailAccount" DisplayName="Use Desktop Outlook App" sap:VirtualizedContainerService.HintSize="742,4309" sap2010:WorkflowViewState.IdRef="OutlookApplicationCard_1">
+      <umab:OutlookApplicationCard.Body>
+        <ActivityAction x:TypeArguments="um:IMailQuickHandle">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="um:IMailQuickHandle" Name="MyInbox" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="708,4102" sap2010:WorkflowViewState.IdRef="Sequence_1">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <umab:ForEachEmailX DisplayName="For Each Email" sap:VirtualizedContainerService.HintSize="674,611" sap2010:WorkflowViewState.IdRef="ForEachEmailX_1" IncludeSubfolders="False" Mails="[MyInbox.Folder(&quot;Inbox&quot;)]" NumberOfEmailsLimit="100" UnreadOnly="True" WithAttachmentsOnly="False">
+              <umab:ForEachEmailX.Body>
+                <ActivityAction x:TypeArguments="snm:MailMessage, x:Int32">
+                  <ActivityAction.Argument1>
+                    <DelegateInArgument x:TypeArguments="snm:MailMessage" Name="CurrentMail" />
+                  </ActivityAction.Argument1>
+                  <ActivityAction.Argument2>
+                    <DelegateInArgument x:TypeArguments="x:Int32" Name="CurrentIndex" />
+                  </ActivityAction.Argument2>
+                  <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="468,314" sap2010:WorkflowViewState.IdRef="Sequence_2">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <umab:SaveMailAttachmentsX Attachments="{x:Null}" DisplayName="Save Email Attachments" ExcludeInlineAttachments="True" FolderPath="[string.Format(&quot;{0}\Invoices&quot;, System.IO.Directory.GetCurrentDirectory())]" sap:VirtualizedContainerService.HintSize="434,254" sap2010:WorkflowViewState.IdRef="SaveMailAttachmentsX_1" Message="[CurrentMail]" OverwriteExisting="True" />
+                  </Sequence>
+                </ActivityAction>
+              </umab:ForEachEmailX.Body>
+              <umab:ForEachEmailX.MailFilter>
+                <umabf:MailFilterArgument LogicalOperator="And">
+                  <umabf:MailFilterArgument.Filters>
+                    <scg:List x:TypeArguments="umabf:SingleMailFilterArgument" Capacity="2">
+                      <umabf:SingleMailFilterArgument DateEqualsFilter="{x:Null}" Criteria="From" DateFilter="SevenDays" Operator="Contains" Value="automation-first@uipath.com" />
+                      <umabf:SingleMailFilterArgument DateEqualsFilter="{x:Null}" Value="{x:Null}" Criteria="Date" DateFilter="Today" Operator="NewerThan" />
+                    </scg:List>
+                  </umabf:MailFilterArgument.Filters>
+                </umabf:MailFilterArgument>
+              </umab:ForEachEmailX.MailFilter>
+            </umab:ForEachEmailX>
+            <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Use Browser Chrome: ACME System 1 - Dashboard" sap:VirtualizedContainerService.HintSize="674,2994" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" ScopeGuid="805c4e86-78bf-4f4d-8691-73babef515f9" Version="V2">
+              <uix:NApplicationCard.Body>
+                <ActivityAction x:TypeArguments="x:Object">
+                  <ActivityAction.Argument>
+                    <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+                  </ActivityAction.Argument>
+                  <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="640,2744" sap2010:WorkflowViewState.IdRef="Sequence_3">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <ui:ForEachFileX DisplayName="For Each File in Folder" Folder="[string.Format(&quot;{0}\Invoices&quot;, System.IO.Directory.GetCurrentDirectory())]" sap:VirtualizedContainerService.HintSize="606,2682" sap2010:WorkflowViewState.IdRef="ForEachFileX_1" IncludeSubDirectories="False" OrderBy="NameAscFirst" SkipFolderWithoutPermission="False">
+                      <ui:ForEachFileX.Body>
+                        <ActivityAction x:TypeArguments="si:FileInfo, x:Int32">
+                          <ActivityAction.Argument1>
+                            <DelegateInArgument x:TypeArguments="si:FileInfo" Name="CurrentFile" />
+                          </ActivityAction.Argument1>
+                          <ActivityAction.Argument2>
+                            <DelegateInArgument x:TypeArguments="x:Int32" Name="CurrentIndex" />
+                          </ActivityAction.Argument2>
+                          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="572,2390" sap2010:WorkflowViewState.IdRef="Sequence_4">
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                            <ueab:ExcelApplicationCard Password="{x:Null}" ReadFormatting="{x:Null}" SensitivityLabel="{x:Null}" DisplayName="Use Excel File" sap:VirtualizedContainerService.HintSize="538,2328" sap2010:WorkflowViewState.IdRef="ExcelApplicationCard_1" ResizeWindow="None" SensitivityOperation="None" TemplatePath="Template_Invoice.xlsx" UseTemplate="True" WorkbookPath="[CurrentFile.FullName]">
+                              <ueab:ExcelApplicationCard.Body>
+                                <ActivityAction x:TypeArguments="ue:IWorkbookQuickHandle">
+                                  <ActivityAction.Argument>
+                                    <DelegateInArgument x:TypeArguments="ue:IWorkbookQuickHandle" Name="Invoice" />
+                                  </ActivityAction.Argument>
+                                  <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="504,2007" sap2010:WorkflowViewState.IdRef="Sequence_5">
+                                    <sap:WorkflowViewStateService.ViewState>
+                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                      </scg:Dictionary>
+                                    </sap:WorkflowViewStateService.ViewState>
+                                    <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'Insert the'" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="470,251" sap2010:WorkflowViewState.IdRef="NTypeInto_1" ScopeIdentifier="805c4e86-78bf-4f4d-8691-73babef515f9" Text="[Invoice.Sheet(&quot;Invoice&quot;).Cell(&quot;E8&quot;)]" Version="V3">
+                                      <uix:NTypeInto.Target>
+                                        <uix:TargetAnchorable BrowserURL="https://acme-test.uipath.com/first-automation/vendor" DesignTimeRectangle="664, 516, 228, 53" DesignTimeScaleFactor="1.25" ElementType="InputBox" FullSelectorArgument="&lt;webctrl id='vendor' tag='INPUT' /&gt;" FuzzySelectorArgument="&lt;webctrl id='vendor' tag='INPUT' type='email' class='' aaname='' /&gt;" Guid="964ed469-3124-46b0-bfd7-257598096948" ImageBase64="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" InformativeScreenshot="c2878643c428a1487185301bc14b97e3.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ACME System 1 - Dashboard' /&gt;" SearchSteps="FuzzySelector, Image" Version="V1" Visibility="Interactive">
+                                          <uix:TargetAnchorable.Anchors>
+                                            <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                              <uix:Target DesignTimeRectangle="664, 463, 1250, 36" ElementType="Text" FullSelectorArgument="&lt;webctrl class='instructions' parentid='second' tag='DIV' /&gt;" FuzzySelectorArgument="&lt;webctrl class='instructions' parentid='second' tag='DIV' type='' aaname='                 Insert the client code to generate the discount value according to the promotion.             ' check:innerText='Insert the client code to generate the discount value according to the promotion.' /&gt;" Guid="aa054cc3-676f-4096-a131-b84be292f895" ImageBase64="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" SearchSteps="FuzzySelector, Image" />
+                                            </scg:List>
+                                          </uix:TargetAnchorable.Anchors>
+                                        </uix:TargetAnchorable>
+                                      </uix:NTypeInto.Target>
+                                    </uix:NTypeInto>
+                                    <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'BUTTON submitButton'" sap:VirtualizedContainerService.HintSize="470,190" sap2010:WorkflowViewState.IdRef="NClick_1" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="805c4e86-78bf-4f4d-8691-73babef515f9" Version="V3">
+                                      <uix:NClick.Target>
+                                        <uix:TargetAnchorable BrowserURL="https://acme-test.uipath.com/first-automation/vendor" DesignTimeRectangle="891, 515, 53, 56" DesignTimeScaleFactor="1.25" ElementType="Button" FullSelectorArgument="&lt;webctrl id='submitButton' tag='BUTTON' /&gt;" FuzzySelectorArgument="&lt;webctrl id='submitButton' tag='BUTTON' type='submit' class='' aaname='' /&gt;" Guid="91b563f9-7f4b-453b-95bf-50ce10b808b7" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAADkAAAA8CAYAAADc1RI2AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAHTSURBVGhD7duxSsNQFMbxPoUv0idwcRPcHDt1cZTSJZvu4tRRNzdBpFuXQkFKFwkUKi6KFAIFKwjJbSp4zBFbPuiVSnrvibe5f/joEkh/hIQMbYVKULmQn08j+jjep/nejtNjA1uwSrPZJN42ABdjC7a8krqDXR7mkS4P80iXh3mky8M80uVhHunyMI80ufQ2pDiOKR73SAX6Y0wOE0EugYtF9qGYAPKEklcACkExAWSVVDhdRVqGYkL35CGpYaSHTgZWoJjYg+cbei8HxQSRvF2a9WWgmDCSV6XZ3bN1KFYAkpdBu3ahWEFIXgbtPFiDYvmRwTklYUjJaMNNNEgDUCw3Ug01X8z0NoBi+ZGPmi9lY/1Ae/51w/45ckrJzYH2/OuG5UauvHQbX/Yq2A0o1Zz7L8PyP3hM7Ch7eY/MA3lYcUh+OlsC8rBikMEFJW/2gDxMHJmeXlkH8jBRZHp2LQLkYWLItNWmWAjIw0SQaatD8bsemHQaxoE8TAAZ/PJ+ag/IwwSQdVIvskAeJnNP1rKrOZYD8jCxB8+81iDVa5O6rFsH8jA5pPAwj3R5mEe6PMwjXR7mkS4P80iXh3mky8PKgSzVD+23+i8TP59bXQmQRF/ThvoXvsDeTwAAAABJRU5ErkJggg==" InformativeScreenshot="f0f707b325c9c2aa35ae5602d466f07c.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ACME System 1 - Dashboard' /&gt;" SearchSteps="FuzzySelector, Image" Version="V1" Visibility="Interactive">
+                                          <uix:TargetAnchorable.Anchors>
+                                            <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                              <uix:Target DesignTimeRectangle="664, 463, 1250, 36" ElementType="Text" FullSelectorArgument="&lt;webctrl class='instructions' parentid='second' tag='DIV' /&gt;" FuzzySelectorArgument="&lt;webctrl class='instructions' parentid='second' tag='DIV' type='' aaname='                 Insert the client code to generate the discount value according to the promotion.             ' check:innerText='Insert the client code to generate the discount value according to the promotion.' /&gt;" Guid="ee8a0505-c981-45b9-9dcb-f75410ee94c3" ImageBase64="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" SearchSteps="FuzzySelector, Image" />
+                                            </scg:List>
+                                          </uix:TargetAnchorable.Anchors>
+                                        </uix:TargetAnchorable>
+                                      </uix:NClick.Target>
+                                    </uix:NClick>
+                                    <uix:NGetText DisplayName="Get Text 'Discount'" sap:VirtualizedContainerService.HintSize="470,190" sap2010:WorkflowViewState.IdRef="NGetText_1" ScopeIdentifier="805c4e86-78bf-4f4d-8691-73babef515f9" TextString="[CustomerDiscount]" Version="V3">
+                                      <uix:NGetText.Target>
+                                        <uix:TargetAnchorable BrowserURL="https://acme-test.uipath.com/first-automation/vendor" DesignTimeRectangle="664, 676, 499, 146" DesignTimeScaleFactor="1.25" ElementType="Text" FullSelectorArgument="&lt;webctrl id='discount' tag='H2' /&gt;" FuzzySelectorArgument="&lt;webctrl id='discount' tag='H2' type='' class='discount no-discount' /&gt;" Guid="8887d1c5-21d5-41ef-a477-90356fb3e2e2" InformativeScreenshot="fc65b8654adb8ff747d9b0198c679f2e.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ACME System 1 - Dashboard' /&gt;" SearchSteps="FuzzySelector" Version="V1" Visibility="Interactive">
+                                          <uix:TargetAnchorable.Anchors>
+                                            <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                              <uix:Target DesignTimeRectangle="664, 615, 131, 36" ElementType="Text" FullSelectorArgument="&lt;webctrl parentid='product-card' tag='H1' /&gt;" FuzzySelectorArgument="&lt;webctrl parentid='product-card' tag='H1' type='' class='' aaname='Discount' check:innerText='Discount' /&gt;" Guid="30a86d3c-d319-4f12-b22a-441c8bfb4824" ImageBase64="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" SearchSteps="FuzzySelector, Image" />
+                                            </scg:List>
+                                          </uix:TargetAnchorable.Anchors>
+                                        </uix:TargetAnchorable>
+                                      </uix:NGetText.Target>
+                                    </uix:NGetText>
+                                    <If Condition="[CustomerDiscount &lt;&gt; string.Format(&quot;This client doesn't benefit from any discount&quot;)]" sap:VirtualizedContainerService.HintSize="470,627" sap2010:WorkflowViewState.IdRef="If_1">
+                                      <If.Then>
+                                        <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="468,244" sap2010:WorkflowViewState.IdRef="Sequence_6">
+                                          <sap:WorkflowViewStateService.ViewState>
+                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                            </scg:Dictionary>
+                                          </sap:WorkflowViewStateService.ViewState>
+                                          <ueab:WriteCellX Cell="[Invoice.Sheet(&quot;Invoice&quot;).Cell(&quot;E18&quot;)]" DisplayName="Write Cell" sap:VirtualizedContainerService.HintSize="434,184" sap2010:WorkflowViewState.IdRef="WriteCellX_2" Value="[CustomerDiscount]" />
+                                        </Sequence>
+                                      </If.Then>
+                                      <If.Else>
+                                        <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="468,244" sap2010:WorkflowViewState.IdRef="Sequence_7">
+                                          <sap:WorkflowViewStateService.ViewState>
+                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                            </scg:Dictionary>
+                                          </sap:WorkflowViewStateService.ViewState>
+                                          <ueab:WriteCellX Cell="[Invoice.Sheet(&quot;Invoice&quot;).Cell(&quot;E18&quot;)]" DisplayName="Write Cell" sap:VirtualizedContainerService.HintSize="434,184" sap2010:WorkflowViewState.IdRef="WriteCellX_3" Value="[0]" />
+                                        </Sequence>
+                                      </If.Else>
+                                    </If>
+                                    <ueab:WriteCellX Cell="[Invoice.Sheet(&quot;Invoice&quot;).Cell(&quot;A31&quot;)]" DisplayName="Write Cell" sap:VirtualizedContainerService.HintSize="470,193" sap2010:WorkflowViewState.IdRef="WriteCellX_1" Value="[string.Format(&quot;Charlie, charlie@mail.com&quot;)]" />
+                                    <ui:TextToLeftRight DisplayName="Text to Left/Right" FullText="[CurrentFile.Name]" sap:VirtualizedContainerService.HintSize="470,308" sap2010:WorkflowViewState.IdRef="TextToLeftRight_1" Separator="." SeparatorKey="Custom" TextToLeft="[FileName]" TextToRight="[FileExtension]" />
+                                    <ueab:SaveAsPdfX EndPage="{x:Null}" StartPage="{x:Null}" DestinationPdfPath="[string.Format(&quot;PDFs/{0}&quot;, FileName)]" DisplayName="Save Excel File As PDF" sap:VirtualizedContainerService.HintSize="470,186" sap2010:WorkflowViewState.IdRef="SaveAsPdfX_1" SaveQuality="StandardQuality" Workbook="[Invoice]" />
+                                  </Sequence>
+                                </ActivityAction>
+                              </ueab:ExcelApplicationCard.Body>
+                            </ueab:ExcelApplicationCard>
+                          </Sequence>
+                        </ActivityAction>
+                      </ui:ForEachFileX.Body>
+                    </ui:ForEachFileX>
+                  </Sequence>
+                </ActivityAction>
+              </uix:NApplicationCard.Body>
+              <uix:NApplicationCard.TargetApp>
+                <uix:TargetApp Area="0, 0, 0, 0" BrowserType="Chrome" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAReSURBVFhHvZdtbFNlFMcf3SxUfI0miLAEWdShCV+EGD9oUJBJAobwQb8IGklkKEQkcy8MZK90tGsnZbxsvkDmxsYkS8QFPhDYLIy+sbv2rhW3dYPFbGyVbYwJJMu2wzm3Prd317ZCc+uHf9vnPC/n13PPc57nMrZX6EPdQo39zyKf1wgAZJWQ2sJtzYVrkw+lDT9G5UbBZWB5TmC7XIlRHgnXJ4hSyecwAYwxAzawM/1EoKFSvLEh97eBjOw4xedmNg9k7LSFRO2sloEMg2Po0x3n+4tYMUaiUIr0SAiAiL5xwfrGqyvSt69hiZZuXzv6cwP+cQVAoRveqQtsizRBS33vHV6cTAD5agA0rG7o+SLSpHg0ODG9aGlFR+vy+kCl0l4p3HgpKkC6RgAA8GxSqQfY5zZgm22wq3XwFO+zOIeiA6z5OQyQctBXpTd6BdwZwrsNPVZuV2vJD3/YWOFl9xNmr5hULGwiW8v1OxvZpmZg5SKw7a2Y8e3Ax5c5g9EB1p4MA+hNnjssH7dlth2WHusMcrta8yt8wHLswIpwbEHbUW5P/e4KsK0XJDX2jBVw+30DPGkR7awIt8pOJ7xR03WO29VadNg/Ke1tLDJPfyvuUfbtbu5fn+MIvqK0HYmVAzMAzKJTAdCsXEQpBJimMQQwx+TNjzRm6PbUQ/x3lWc4cQC60nYZYOEhP+jxsTxqbAfMp3JurxZHNAY44p/iAHpFBB63eIF9jbmBJVhn9Bi5vdanPYAcASUA/mtgu7H24+H2nLVDttdoDZAaBWAB7Q4CwLo/d38cAE9Z7hsg4iOIC+B9BcDsfR6XdGrhFltW3XWe29VKq/JPSAAGHFsiyPs9LgBlJcQk8mGFA5ZlhxX1gTPcrlbKobCjOWavidvjAnjreEAG+Ph03yn21SVgmZfg9druAW5XK9mI2Y5HOct2gFUIbuH25w/EAfBmTRjgqH9ks1RK6VDBx9B5a+IF3sc1DbCE5TqoBEvb7drfE/N431xrx4MDrKwPA5D0Zeg8FxehwXvckHfh+icmVzCt7vfRxTkt/VmMzopinLv1IrxW03VTOTdaBKpjAbynOo6b/hzfwj46hxmO/ZQPGGZdGYac2plYZOgOSU4+s8HoFKxSzk2hHKBHg3VgntUnnxExI6AGIH3Y1NfGdmAufInHKk2ik48umBgRsusK3LDhbL9c6biYAZ1suyglMUbpILfX+R8QgNTUO77sg8beX58xeuAxrO3JeL7Pt4jjG3+5+lPf3UldpDlvH+++mXqgY/LlSj8srw1kcfsxMcZhFA1ASx0WYgDglSzhl9IfPcNpUQHwUro20iStNQsf47+v5ZjN6072lpy4Mrqw3BV81eSYKSPKjCq1D0ptc4Qx/6UK4a8XjY6hdcmUoJi86FsCCL2aIUQSdszGRHsYvylMWusRFNuLotoReh2UXs1CDXpXo9cl2l5ElwjxtblPEn50o0ZQQUmGf74ToZlro0+h8x4tMHhuvyezngAAAABJRU5ErkJggg==" InformativeScreenshot="76866f011a9cdadc021d34bbf44d1170.jpg" Selector="&lt;html app='chrome.exe' title='ACME System 1 - Dashboard' /&gt;" Title="ACME System 1 - Dashboard" Url="https://acme-test.uipath.com/first-automation/vendor" />
+              </uix:NApplicationCard.TargetApp>
+            </uix:NApplicationCard>
+            <umab:SendMailX Bcc="{x:Null}" Body="{x:Null}" Cc="{x:Null}" HtmlBodyFromText="{x:Null}" ReplyTo="{x:Null}" Account="[MyInbox]" BodyType="Text" DisplayName="Send Email" sap:VirtualizedContainerService.HintSize="674,437" sap2010:WorkflowViewState.IdRef="SendMailX_1" Importance="Normal" MaxBodyDocumentSizeMB="2" Sensitivity="Normal" Subject="Today's Invoices" To="citizen.developer@uipath.com" UseDocumentAsBody="False">
+              <umab:SendMailX.Files>
+                <scg:List x:TypeArguments="InArgument(x:String)" Capacity="1">
+                  <InArgument x:TypeArguments="x:String">[string.Format("{0}\PDFs", System.IO.Directory.GetCurrentDirectory())]</InArgument>
+                </scg:List>
+              </umab:SendMailX.Files>
+              <umab:SendMailX.HtmlBodyFromFile>
+                <umabh:HtmlContentArgument HtmlBody="{x:Null}" FilePath=".data/HtmlContent0.html">
+                  <umabh:HtmlContentArgument.RuntimeImages>
+                    <scg:Dictionary x:TypeArguments="x:String, InArgument(x:String)" />
+                  </umabh:HtmlContentArgument.RuntimeImages>
+                  <umabh:HtmlContentArgument.ValueMappings>
+                    <scg:List x:TypeArguments="umabh:HtmlValueMappingBase" Capacity="0" />
+                  </umabh:HtmlContentArgument.ValueMappings>
+                </umabh:HtmlContentArgument>
+              </umab:SendMailX.HtmlBodyFromFile>
+            </umab:SendMailX>
+          </Sequence>
+        </ActivityAction>
+      </umab:OutlookApplicationCard.Body>
+    </umab:OutlookApplicationCard>
+  </ueab:SequenceX>
+</Activity>

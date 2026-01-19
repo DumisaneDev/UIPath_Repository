@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Edge ACME System 1 - Dashboard",
+  "Type": "App",
+  "Id": "KeRNo2ecgkCU1dOUWMRwcw",
+  "Reference": "vy1TQkA7HEu1lnfqjNeJtw/KeRNo2ecgkCU1dOUWMRwcw",
+  "Created": "2025-11-24T10:24:34.3733594Z",
+  "Updated": "2025-11-24T10:24:34.3733594Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.20.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
